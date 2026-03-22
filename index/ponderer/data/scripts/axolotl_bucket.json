@@ -1,0 +1,74 @@
+{
+  "id": "ponderer:axolotl_bucket",
+  "items": [
+    "minecraft:axolotl_bucket"
+  ],
+  "title": {
+    "zh_cn": "美西螈可爱捏",
+    "en_us": "New Scene - axolotl_bucket"
+  },
+  "structures": [
+    "ponderer:basic"
+  ],
+  "tags": [],
+  "scenes": [
+    {
+      "id": "scene_1",
+      "title": {
+        "zh_cn": "美西螈可爱捏",
+        "en_us": "Scene 1"
+      },
+      "steps": [
+        {
+          "type": "show_structure",
+          "structure": "ponderer:basic_xs",
+          "attachKeyFrame": true
+        },
+        {
+          "type": "create_entity",
+          "entity": "minecraft:axolotl",
+          "pos": [
+            0.5,
+            1.0,
+            0.5
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "Suprise!",
+            "en_us": "Edit this ponder scene!"
+          },
+          "point": [
+            0.5,
+            1.0,
+            0.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "Bilibili @Nobodiiiii",
+            "en_us": "Bilibili @Nobodiiiii"
+          },
+          "point": [
+            0.5,
+            0.0,
+            0.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        }
+      ]
+    }
+  ],
+  "pack": "PordererTest"
+}

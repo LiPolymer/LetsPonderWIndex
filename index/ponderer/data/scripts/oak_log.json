@@ -1,0 +1,134 @@
+{
+  "id": "ponderer:oak_log",
+  "items": [
+    "minecraft:oak_log"
+  ],
+  "title": {
+    "en_us": "Tree Felling Tutorial",
+    "zh_cn": "砍树教程"
+  },
+  "structures": [
+    "ponderer:basic"
+  ],
+  "tags": [],
+  "scenes": [
+    {
+      "id": "scene_1",
+      "title": {
+        "en_us": "Scene 1",
+        "zh_cn": "场景 1"
+      },
+      "steps": [
+        {
+          "type": "show_structure",
+          "structure": "ponderer:standard_tree",
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "text",
+          "duration": 30,
+          "text": {
+            "en_us": "This is a tree.",
+            "zh_cn": "这是一棵树"
+          },
+          "point": [
+            0.5,
+            5.0,
+            0.5
+          ],
+          "color": "green",
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 40
+        },
+        {
+          "type": "rotate_camera_y",
+          "degrees": 30.0
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "你可以砍它",
+            "en_us": "You can cut it down."
+          },
+          "point": [
+            2.5,
+            1.5,
+            2.0
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "show_controls",
+          "duration": 60,
+          "point": [
+            2.5,
+            1.5,
+            2.0
+          ],
+          "direction": "down",
+          "action": "left",
+          "item": "minecraft:iron_axe",
+          "attachKeyFrame": true
+        }
+      ]
+    },
+    {
+      "id": "s_8a033",
+      "title": {
+        "zh_cn": "场景 2",
+        "en_us": "Scene 2"
+      },
+      "steps": [
+        {
+          "type": "show_structure"
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "..."
+          },
+          "point": [
+            0.5,
+            5.0,
+            0.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "type": "idle",
+          "duration": 40
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "好蠢的教程",
+            "en_us": "What a dumb tutorial."
+          },
+          "point": [
+            0.0,
+            4.5,
+            0.5
+          ],
+          "placeNearTarget": true
+        }
+      ]
+    }
+  ],
+  "pack": "PordererTest"
+}
