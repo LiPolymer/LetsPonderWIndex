@@ -1,5 +1,11 @@
 {
   "items": {
+    "dndesires": {
+      "type": "fragment",
+      "author": "LiPolymer",
+      "pathway": "dndesires/fragment.json",
+      "hash": "4cd8ff3c3b79301efecf4ba860807854c69868e9"
+    },
     "ponderer": {
       "type": "fragment",
       "author": "Nobodiiiii",

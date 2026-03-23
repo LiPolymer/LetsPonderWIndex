@@ -1,0 +1,336 @@
+{
+  "id": "ponderer:industrial_fan",
+  "items": [
+    "dndesires:industrial_fan"
+  ],
+  "title": {
+    "en_us": "New Scene - industrial_fan",
+    "zh_cn": "新场景 - industrial_fan"
+  },
+  "structures": [
+    "ponderer:basic"
+  ],
+  "tags": [],
+  "scenes": [
+    {
+      "id": "scene_1",
+      "title": {
+        "en_us": "Scene 1",
+        "zh_cn": "场景 1"
+      },
+      "steps": [
+        {
+          "type": "show_structure",
+          "attachKeyFrame": true
+        },
+        {
+          "type": "set_block",
+          "block": "dndesires:industrial_fan",
+          "blockProperties": {
+            "facing": "west"
+          },
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "blockPos2": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{Generating:0b,NeedsSpeedUpdate:1b,Owner:[I;940439953,-167562164,-1601161573,-1389718966],Speed:0.0f}"
+        },
+        {
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "type": "highlight_section",
+          "duration": 30,
+          "color": "green",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "blockPos2": [
+            2,
+            1,
+            2
+          ]
+        },
+        {
+          "type": "text",
+          "duration": 30,
+          "text": {
+            "zh_cn": "这是一台工业风扇"
+          },
+          "point": [
+            2.5,
+            1.5,
+            2.0
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "type": "idle",
+          "duration": 30
+        },
+        {
+          "type": "rotate_camera_y",
+          "duration": 15,
+          "degrees": 90.0,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "text",
+          "duration": 25,
+          "text": {
+            "zh_cn": "可以注意到它后面并没有动力输入"
+          },
+          "point": [
+            2.0,
+            1.5,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "type": "idle",
+          "duration": 30
+        },
+        {
+          "type": "set_block",
+          "block": "dndesires:creative_gear_motor",
+          "blockProperties": {
+            "waterlogged": "false",
+            "facing": "west"
+          },
+          "blockPos": [
+            2,
+            1,
+            1
+          ],
+          "blockPos2": [
+            2,
+            1,
+            1
+          ],
+          "nbt": "{NeedsSpeedUpdate:1b,Network:{AddedCapacity:16384.0f,Capacity:524288.0f,Id:-70093865697208L,Size:2,Stress:128.0f},ScrollValue:-32,Speed:32.0f}"
+        },
+        {
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "facing": "west"
+          },
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "blockPos2": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{Generating:0b,NeedsSpeedUpdate:1b,Network:{AddedStress:4.0f,Capacity:524288.0f,Id:-70093865697208L,Size:2,Stress:128.0f},Owner:[I;940439953,-167562164,-1601161573,-1389718966],Source:[I;-255,72,140],Speed:-32.0f}"
+        },
+        {
+          "type": "idle",
+          "duration": 5
+        },
+        {
+          "type": "highlight_section",
+          "duration": 30,
+          "color": "white",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "blockPos2": [
+            2,
+            1,
+            1
+          ]
+        },
+        {
+          "type": "rotate_camera_y",
+          "duration": 10,
+          "degrees": -100.0
+        },
+        {
+          "type": "text",
+          "duration": 30,
+          "text": {
+            "zh_cn": "需要使用齿轮从侧面传入动力"
+          },
+          "point": [
+            2.5,
+            1.5,
+            1.0
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "type": "idle",
+          "duration": 35
+        },
+        {
+          "type": "set_block",
+          "block": "dndesires:industrial_fan",
+          "blockProperties": {
+            "facing": "west"
+          },
+          "blockPos": [
+            2,
+            1,
+            3
+          ],
+          "blockPos2": [
+            2,
+            1,
+            3
+          ],
+          "nbt": "{Generating:0b,NeedsSpeedUpdate:1b,Network:{AddedStress:4.0f,Capacity:524288.0f,Id:-70093865697208L,Size:3,Stress:256.0f},Owner:[I;940439953,-167562164,-1601161573,-1389718966],Source:[I;-255,72,139],Speed:32.0f}",
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 3
+        },
+        {
+          "type": "set_block",
+          "block": "dndesires:industrial_fan",
+          "blockProperties": {
+            "facing": "west"
+          },
+          "blockPos": [
+            2,
+            1,
+            4
+          ],
+          "blockPos2": [
+            2,
+            1,
+            4
+          ],
+          "nbt": "{Generating:0b,NeedsSpeedUpdate:1b,Network:{AddedStress:4.0f,Capacity:524288.0f,Id:-70093865697208L,Size:3,Stress:256.0f},Owner:[I;940439953,-167562164,-1601161573,-1389718966],Source:[I;-255,72,140],Speed:-32.0f}"
+        },
+        {
+          "type": "idle",
+          "duration": 3
+        },
+        {
+          "type": "highlight_section",
+          "duration": 30,
+          "color": "white",
+          "blockPos": [
+            2,
+            1,
+            4
+          ],
+          "blockPos2": [
+            2,
+            1,
+            2
+          ]
+        },
+        {
+          "type": "text",
+          "duration": 30,
+          "text": {
+            "zh_cn": "可以这样并排放置"
+          },
+          "point": [
+            2.0,
+            1.5,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "type": "idle",
+          "duration": 35
+        },
+        {
+          "type": "highlight_section",
+          "duration": 30,
+          "color": "output",
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "blockPos2": [
+            2,
+            1,
+            2
+          ],
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 3
+        },
+        {
+          "type": "highlight_section",
+          "duration": 30,
+          "color": "input",
+          "blockPos": [
+            2,
+            1,
+            3
+          ],
+          "blockPos2": [
+            2,
+            1,
+            3
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 3
+        },
+        {
+          "type": "highlight_section",
+          "duration": 30,
+          "color": "output",
+          "blockPos": [
+            2,
+            1,
+            4
+          ],
+          "blockPos2": [
+            2,
+            1,
+            4
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 3
+        },
+        {
+          "type": "text",
+          "duration": 30,
+          "text": {
+            "zh_cn": "旋转方向依然遵守齿轮规则"
+          },
+          "point": [
+            2.0,
+            1.5,
+            3.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "type": "idle",
+          "duration": 35
+        }
+      ]
+    }
+  ],
+  "pack": "Let's Ponderw Original"
+}
