@@ -1,0 +1,221 @@
+{
+  "id": "ponderer:inverse_gearshift",
+  "items": [
+    "dndesires:inverse_gearshift"
+  ],
+  "title": {
+    "en_us": "New Scene - inverse_gearshift",
+    "zh_cn": "新场景 - inverse_gearshift"
+  },
+  "structures": [
+    "ponderer:basic"
+  ],
+  "tags": [],
+  "scenes": [
+    {
+      "id": "scene_1",
+      "title": {
+        "en_us": "Scene 1",
+        "zh_cn": "场景 1"
+      },
+      "steps": [
+        {
+          "type": "show_structure",
+          "attachKeyFrame": true
+        },
+        {
+          "type": "set_block",
+          "block": "dndesires:inverse_gearshift",
+          "blockProperties": {
+            "axis": "z"
+          },
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "blockPos2": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{NeedsSpeedUpdate:1b,Network:{Capacity:262144.0f,Id:3573413945422L,Size:3,Stress:0.0f},Source:[I;13,78,283],Speed:0.0f}"
+        },
+        {
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "type": "text",
+          "duration": 30,
+          "text": {
+            "en_us": "Edit this ponder scene!",
+            "zh_cn": "反转齿轮箱, 但是不需要红石输入"
+          },
+          "point": [
+            2.5,
+            2.0,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "type": "idle",
+          "duration": 35
+        },
+        {
+          "type": "set_block",
+          "block": "create:creative_motor",
+          "blockProperties": {
+            "facing": "north"
+          },
+          "blockPos": [
+            2,
+            1,
+            4
+          ],
+          "blockPos2": [
+            2,
+            1,
+            4
+          ],
+          "nbt": "{HasAttachedComputer:0b,NeedsSpeedUpdate:1b,Network:{AddedCapacity:16384.0f,Capacity:262144.0f,Id:3573413945422L,Size:1,Stress:0.0f},ScrollValue:16,Speed:16.0f}"
+        },
+        {
+          "type": "idle",
+          "duration": 5
+        },
+        {
+          "type": "set_block",
+          "block": "create:cogwheel",
+          "blockProperties": {
+            "waterlogged": "false",
+            "axis": "z"
+          },
+          "blockPos": [
+            2,
+            1,
+            3
+          ],
+          "blockPos2": [
+            2,
+            1,
+            3
+          ],
+          "nbt": "{NeedsSpeedUpdate:1b,Network:{Capacity:262144.0f,Id:3573413945422L,Size:2,Stress:0.0f},Source:[I;13,78,282],Speed:16.0f}"
+        },
+        {
+          "type": "modify_block_entity_nbt",
+          "blockProperties": {
+            "axis": "z"
+          },
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "blockPos2": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{NeedsSpeedUpdate:1b,Network:{Capacity:262144.0f,Id:3573413945422L,Size:3,Stress:0.0f},Source:[I;13,78,283],Speed:16.0f}"
+        },
+        {
+          "type": "idle",
+          "duration": 5
+        },
+        {
+          "type": "set_block",
+          "block": "create:cogwheel",
+          "blockProperties": {
+            "waterlogged": "false",
+            "axis": "z"
+          },
+          "blockPos": [
+            2,
+            1,
+            1
+          ],
+          "blockPos2": [
+            2,
+            1,
+            1
+          ],
+          "nbt": "{NeedsSpeedUpdate:1b,Network:{Capacity:262144.0f,Id:3573413945422L,Size:4,Stress:0.0f},Source:[I;13,78,284],Speed:-16.0f}"
+        },
+        {
+          "type": "idle",
+          "duration": 5
+        },
+        {
+          "type": "text",
+          "duration": 30,
+          "text": {
+            "zh_cn": "...就像这样!"
+          },
+          "point": [
+            2.0,
+            1.5,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "type": "idle",
+          "duration": 35
+        },
+        {
+          "type": "set_block",
+          "block": "minecraft:lever",
+          "blockProperties": {
+            "face": "wall",
+            "powered": "true",
+            "facing": "west"
+          },
+          "blockPos": [
+            1,
+            1,
+            2
+          ],
+          "blockPos2": [
+            1,
+            1,
+            2
+          ],
+          "attachKeyFrame": true
+        },
+        {
+          "type": "indicate_redstone",
+          "blockPos": [
+            1,
+            1,
+            2
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 5
+        },
+        {
+          "type": "text",
+          "duration": 30,
+          "text": {
+            "zh_cn": "即使输入红石信号, 旋转方向也不会改变"
+          },
+          "point": [
+            1.5,
+            1.5,
+            1.0
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "type": "idle",
+          "duration": 30
+        }
+      ]
+    }
+  ],
+  "pack": "Let's Ponderw Original"
+}

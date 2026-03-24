@@ -1,0 +1,93 @@
+{
+  "id": "ponderer:omni_gearbox",
+  "items": [
+    "dndesires:omni_gearbox"
+  ],
+  "title": {
+    "zh_cn": "Omni Gearbox",
+    "en_us": "New Scene - omni_gearbox"
+  },
+  "structures": [
+    "ponderer:basic"
+  ],
+  "tags": [],
+  "scenes": [
+    {
+      "id": "scene_1",
+      "title": {
+        "zh_cn": "全向齿轮箱",
+        "en_us": "Scene 1"
+      },
+      "steps": [
+        {
+          "type": "show_structure",
+          "attachKeyFrame": true
+        },
+        {
+          "type": "set_block",
+          "block": "dndesires:omni_gearbox",
+          "blockProperties": {
+            "top_shaft": "true",
+            "south_shaft": "true",
+            "west_shaft": "true",
+            "north_shaft": "true",
+            "bottom_shaft": "true"
+          },
+          "blockPos": [
+            2,
+            1,
+            2
+          ],
+          "blockPos2": [
+            2,
+            1,
+            2
+          ],
+          "nbt": "{NeedsSpeedUpdate:1b,Speed:0.0f}"
+        },
+        {
+          "type": "idle",
+          "duration": 15
+        },
+        {
+          "type": "text",
+          "duration": 30,
+          "text": {
+            "zh_cn": "一个六面都有旋转连接的齿轮箱!",
+            "en_us": "Edit this ponder scene!"
+          },
+          "point": [
+            2.5,
+            2.0,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "rotate_camera_y",
+          "duration": 30,
+          "degrees": 360.0
+        },
+        {
+          "type": "idle",
+          "duration": 35
+        },
+        {
+          "type": "text",
+          "duration": 30,
+          "text": {
+            "zh_cn": "带来更多传动可能!"
+          },
+          "point": [
+            2.0,
+            1.5,
+            2.5
+          ],
+          "placeNearTarget": true
+        }
+      ]
+    }
+  ],
+  "pack": "Let's Ponderw Original"
+}

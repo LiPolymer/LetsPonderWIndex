@@ -1,6 +1,9 @@
 {
   "author": "LiPolymer",
   "files": {
-    "scripts/industrial_fan.json": "f9b1423120bb392ecab798bd92522ac870667b60"
+    "scripts/industrial_fan.json": "f9b1423120bb392ecab798bd92522ac870667b60",
+    "scripts/inverse_gearshift.json": "d2f9496f858e1f8268b1bd47171a0c8f3ec89431",
+    "scripts/omni_gearbox.json": "c6bccdbe765f980a9294808c52c6c55bd811ce0e",
+    "scripts/omni_speed_controller.json": "b7bc858318a4baebdc9fa171feb01882949b730f"
   }
 }
