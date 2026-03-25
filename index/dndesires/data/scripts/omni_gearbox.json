@@ -4,8 +4,8 @@
     "dndesires:omni_gearbox"
   ],
   "title": {
-    "zh_cn": "Omni Gearbox",
-    "en_us": "New Scene - omni_gearbox"
+    "zh_cn": "全向齿轮箱",
+    "en_us": "Omni Gearbox"
   },
   "structures": [
     "ponderer:basic"
@@ -16,7 +16,7 @@
       "id": "scene_1",
       "title": {
         "zh_cn": "全向齿轮箱",
-        "en_us": "Scene 1"
+        "en_us": "Omni Gearbox"
       },
       "steps": [
         {

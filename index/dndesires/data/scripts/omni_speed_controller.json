@@ -4,8 +4,8 @@
     "dndesires:omni_speed_controller"
   ],
   "title": {
-    "zh_cn": "Omni Speed Controler",
-    "en_us": "New Scene - omni_speed_controller"
+    "zh_cn": "通用转速控制器",
+    "en_us": "Omni Speed Controler"
   },
   "structures": [
     "ponderer:basic"
@@ -16,7 +16,7 @@
       "id": "scene_1",
       "title": {
         "zh_cn": "通用转速控制器",
-        "en_us": "Scene 1"
+        "en_us": "Omni Speed Controler"
       },
       "steps": [
         {

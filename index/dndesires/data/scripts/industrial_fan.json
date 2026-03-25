@@ -4,8 +4,8 @@
     "dndesires:industrial_fan"
   ],
   "title": {
-    "en_us": "New Scene - industrial_fan",
-    "zh_cn": "新场景 - industrial_fan"
+    "en_us": "Industrial Fan",
+    "zh_cn": "工业风扇"
   },
   "structures": [
     "ponderer:basic"
@@ -15,8 +15,8 @@
     {
       "id": "scene_1",
       "title": {
-        "en_us": "Scene 1",
-        "zh_cn": "场景 1"
+        "en_us": "Industrial Fan",
+        "zh_cn": "工业风扇"
       },
       "steps": [
         {

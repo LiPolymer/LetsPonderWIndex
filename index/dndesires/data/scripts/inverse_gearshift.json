@@ -4,8 +4,8 @@
     "dndesires:inverse_gearshift"
   ],
   "title": {
-    "en_us": "New Scene - inverse_gearshift",
-    "zh_cn": "新场景 - inverse_gearshift"
+    "en_us": "Inverse Gearshift",
+    "zh_cn": "反转联轴器"
   },
   "structures": [
     "ponderer:basic"
@@ -15,8 +15,8 @@
     {
       "id": "scene_1",
       "title": {
-        "en_us": "Scene 1",
-        "zh_cn": "场景 1"
+        "en_us": "Inverse Gearshift",
+        "zh_cn": "反转联轴器"
       },
       "steps": [
         {
