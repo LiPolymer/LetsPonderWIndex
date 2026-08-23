@@ -1,0 +1,190 @@
+{
+  "id": "ponderer:relay_tower",
+  "items": [
+    "arknights_endfield:relay_tower"
+  ],
+  "title": {
+    "en_us": "New Scene - relay_tower",
+    "zh_cn": "中继器"
+  },
+  "structures": [
+    "ponderer:basic"
+  ],
+  "tags": [],
+  "scenes": [
+    {
+      "id": "scene_1",
+      "title": {
+        "en_us": "Scene 1",
+        "zh_cn": "简介"
+      },
+      "steps": [
+        {
+          "type": "show_structure",
+          "structure": "ponderer:zhongjiqi",
+          "scale": 0.8,
+          "blockPos": [
+            0,
+            0,
+            0
+          ],
+          "blockPos2": [
+            5,
+            5,
+            5
+          ],
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "en_us": "Edit this ponder scene!",
+            "zh_cn": "这是一个中继器"
+          },
+          "point": [
+            2.5,
+            2.0,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "en_us": "Edit this ponder scene!",
+            "zh_cn": "用于中继电力，将电力运输到其他地方"
+          },
+          "point": [
+            2.5,
+            2.0,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "en_us": "Edit this ponder scene!",
+            "zh_cn": "本身不发电，也不耗电，只中转电力"
+          },
+          "point": [
+            2.5,
+            2.0,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "en_us": "Edit this ponder scene!",
+            "zh_cn": "可提供一定范围的供电，可供放置在其半径10米范围内的用电工业设备工作"
+          },
+          "point": [
+            2.5,
+            2.0,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "en_us": "Edit this ponder scene!",
+            "zh_cn": "放置中继器时，它会自动获取全局电网节点管理系统中最近的节点进行连接（80米范围内），如果找到，则会自动连接该节点"
+          },
+          "point": [
+            2.5,
+            2.0,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "en_us": "Edit this ponder scene!",
+            "zh_cn": "如果中继器连接的节点被移除了，那么中继器会在断开后，获取全局电网节点管理系统中的节点信息，每隔1s尝试自动重连其他节点"
+          },
+          "point": [
+            2.5,
+            2.0,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "type": "show_controls",
+          "duration": 60,
+          "point": [
+            2.0,
+            2.0,
+            2.0
+          ],
+          "direction": "down",
+          "action": "right"
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "en_us": "Edit this ponder scene!",
+            "zh_cn": "右键中继器，可获取当前电网的信息"
+          },
+          "point": [
+            2.5,
+            3.0,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 70
+        }
+      ]
+    }
+  ],
+  "pack": "Endfield-Ithink"
+}

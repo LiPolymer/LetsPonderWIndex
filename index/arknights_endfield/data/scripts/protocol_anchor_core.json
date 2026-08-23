@@ -1,0 +1,367 @@
+{
+  "id": "ponderer:protocol_anchor_core",
+  "items": [
+    "arknights_endfield:protocol_anchor_core"
+  ],
+  "title": {
+    "en_us": "New Scene - protocol_anchor_core",
+    "zh_cn": "协议核心"
+  },
+  "structures": [
+    "ponderer:basic"
+  ],
+  "tags": [],
+  "scenes": [
+    {
+      "id": "scene_1",
+      "title": {
+        "en_us": "Scene 1",
+        "zh_cn": "简介"
+      },
+      "steps": [
+        {
+          "type": "show_structure",
+          "structure": "ponderer:xieyihexin",
+          "scale": 0.5,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "en_us": "Edit this ponder scene!",
+            "zh_cn": "这是一个协议核心"
+          },
+          "point": [
+            5.5,
+            5.0,
+            5.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "en_us": "Edit this ponder scene!",
+            "zh_cn": "协议核心无法合成，玩家第一次进入存档会自动获得一个协议核心，切记不要丢失！"
+          },
+          "point": [
+            5.5,
+            5.0,
+            5.5
+          ],
+          "color": "red",
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "en_us": "Edit this ponder scene!",
+            "zh_cn": "协议核心的UI可在其中心打开"
+          },
+          "point": [
+            5.5,
+            2.0,
+            5.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "en_us": "Edit this ponder scene!",
+            "zh_cn": "在UI中可以查看剩余电量和仓库存储物"
+          },
+          "point": [
+            5.5,
+            2.0,
+            5.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "en_us": "Edit this ponder scene!",
+            "zh_cn": "放置协议核心时，需要9×9的空地"
+          },
+          "point": [
+            5.5,
+            5.0,
+            5.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "en_us": "Edit this ponder scene!",
+            "zh_cn": "强烈建议直接将协议核心放置在你的出生点区块附近，或者将协议核心所在区块设定为常加载区块，以保证电力系统的运行"
+          },
+          "point": [
+            5.5,
+            5.0,
+            5.5
+          ],
+          "color": "green",
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "type": "replace_blocks",
+          "block": "minecraft:air",
+          "blockPos": [
+            1,
+            1,
+            1
+          ],
+          "blockPos2": [
+            8,
+            1,
+            8
+          ]
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "en_us": "Edit this ponder scene!",
+            "zh_cn": "破坏中心方块即可破坏整个协议核心"
+          },
+          "point": [
+            5.5,
+            1.0,
+            5.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 70
+        }
+      ]
+    },
+    {
+      "id": "new_2",
+      "title": {
+        "zh_cn": "供电"
+      },
+      "steps": [
+        {
+          "type": "show_structure",
+          "scale": 0.5,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "en_us": "Edit this ponder scene!",
+            "zh_cn": "协议核心本身能够提供200 EFU的电力"
+          },
+          "point": [
+            5.5,
+            5.0,
+            5.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "en_us": "Edit this ponder scene!",
+            "zh_cn": "协议核心内置容量100000 EFU电力的电池，在发电功率小于用电功率时，会消耗电池的电能，反之则充能"
+          },
+          "point": [
+            5.5,
+            5.0,
+            5.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 70
+        }
+      ]
+    },
+    {
+      "id": "new_3",
+      "title": {
+        "zh_cn": "存取物品"
+      },
+      "steps": [
+        {
+          "type": "show_structure",
+          "structure": "ponderer:xieyihexin",
+          "scale": 0.5,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "zoom_scene",
+          "duration": 20,
+          "point": [
+            9.0,
+            0.0,
+            3.0
+          ],
+          "scale": 2.5
+        },
+        {
+          "type": "set_block",
+          "block": "arknights_endfield:protocol_anchor_core_port",
+          "blockPos": [
+            9,
+            1,
+            1
+          ],
+          "blockPos2": [
+            9,
+            1,
+            1
+          ],
+          "immediateDisplay": true,
+          "entranceAnimation": "none"
+        },
+        {
+          "type": "set_block",
+          "block": "arknights_endfield:belt",
+          "blockPos": [
+            9,
+            1,
+            0
+          ],
+          "blockPos2": [
+            9,
+            1,
+            0
+          ],
+          "immediateDisplay": true,
+          "entranceAnimation": "none"
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "可以使用协议核心接口向仓库输入物品"
+          },
+          "point": [
+            9.0,
+            1.0,
+            1.0
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "type": "set_block",
+          "block": "arknights_endfield:protocol_anchor_core_port",
+          "blockProperties": {
+            "facing": "south"
+          },
+          "blockPos": [
+            8,
+            1,
+            1
+          ],
+          "blockPos2": [
+            8,
+            1,
+            1
+          ],
+          "immediateDisplay": true,
+          "entranceAnimation": "none"
+        },
+        {
+          "type": "set_block",
+          "block": "arknights_endfield:output_port",
+          "blockPos": [
+            8,
+            1,
+            0
+          ],
+          "blockPos2": [
+            8,
+            1,
+            0
+          ],
+          "immediateDisplay": true,
+          "entranceAnimation": "none"
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "zh_cn": "也可以使用协议核心接口和输出端口输出物品"
+          },
+          "point": [
+            8.0,
+            1.0,
+            1.0
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 70
+        }
+      ]
+    }
+  ],
+  "pack": "Endfield-Ithink"
+}

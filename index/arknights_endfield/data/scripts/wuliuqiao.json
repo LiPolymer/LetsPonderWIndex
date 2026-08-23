@@ -1,0 +1,123 @@
+{
+  "id": "ponderer:wuliuqiao",
+  "items": [
+    "arknights_endfield:belt_bridge"
+  ],
+  "title": {
+    "en_us": "Belt Bridge",
+    "zh_cn": "物流桥"
+  },
+  "structures": [
+    "ponderer:wuliuqiao"
+  ],
+  "tags": [],
+  "scenes": [
+    {
+      "id": "basic_function",
+      "title": {
+        "en_us": "Basic Function & Crossing Demo",
+        "zh_cn": "简介"
+      },
+      "steps": [
+        {
+          "type": "show_structure",
+          "structure": "ponderer:wuliuqiao",
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "text",
+          "duration": 50,
+          "text": {
+            "en_us": "The Belt Bridge allows two intersecting belts to operate without interference.",
+            "zh_cn": "这是一个物流桥"
+          },
+          "point": [
+            2.0,
+            2.5,
+            2.0
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 60
+        },
+        {
+          "type": "set_block",
+          "block": "arknights_endfield:belt",
+          "blockProperties": {
+            "belt_shape": "east_west"
+          },
+          "blockPos": [
+            1,
+            1,
+            2
+          ],
+          "immediateDisplay": true,
+          "entranceAnimation": "none",
+          "attachKeyFrame": true
+        },
+        {
+          "type": "set_block",
+          "block": "arknights_endfield:belt",
+          "blockProperties": {
+            "belt_shape": "east_west"
+          },
+          "blockPos": [
+            3,
+            1,
+            2
+          ],
+          "immediateDisplay": true,
+          "entranceAnimation": "none"
+        },
+        {
+          "type": "set_block",
+          "block": "arknights_endfield:belt",
+          "blockPos": [
+            2,
+            1,
+            1
+          ],
+          "immediateDisplay": true,
+          "entranceAnimation": "none",
+          "attachKeyFrame": true
+        },
+        {
+          "type": "set_block",
+          "block": "arknights_endfield:belt",
+          "blockPos": [
+            2,
+            1,
+            3
+          ]
+        },
+        {
+          "type": "text",
+          "duration": 50,
+          "text": {
+            "en_us": "The Belt Bridge allows two intersecting belts to operate without interference.",
+            "zh_cn": "可以让两条相互交叉的传送带互不干扰"
+          },
+          "point": [
+            2.0,
+            2.5,
+            2.0
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 60
+        }
+      ]
+    }
+  ],
+  "pack": "Endfield-Ithink"
+}

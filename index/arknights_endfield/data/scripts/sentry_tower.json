@@ -1,0 +1,134 @@
+{
+  "id": "ponderer:sentry_tower",
+  "items": [
+    "arknights_endfield:sentry_tower"
+  ],
+  "title": {
+    "en_us": "New Scene - gun_tower",
+    "zh_cn": "哨戒塔"
+  },
+  "structures": [
+    "ponderer:basic"
+  ],
+  "tags": [],
+  "scenes": [
+    {
+      "id": "scene_1",
+      "title": {
+        "en_us": "Scene 1",
+        "zh_cn": "简介"
+      },
+      "steps": [
+        {
+          "type": "show_structure",
+          "structure": "ponderer:shaojieta",
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "en_us": "Edit this ponder scene!",
+            "zh_cn": "这是一个哨戒塔"
+          },
+          "point": [
+            2.5,
+            2.0,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "type": "create_entity",
+          "entity": "minecraft:zombie",
+          "pos": [
+            4.5,
+            1.0,
+            0.5
+          ],
+          "lookAt": [
+            2.0,
+            3.0,
+            2.0
+          ]
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "en_us": "Edit this ponder scene!",
+            "zh_cn": "可以攻击其攻击范围内的敌对生物"
+          },
+          "point": [
+            2.5,
+            2.0,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "show_controls",
+          "duration": 40,
+          "point": [
+            4.5,
+            3.0,
+            0.5
+          ],
+          "direction": "down",
+          "item": "minecraft:arrow"
+        },
+        {
+          "type": "idle",
+          "duration": 40
+        },
+        {
+          "type": "clear_entities",
+          "blockPos": [
+            0,
+            0,
+            0
+          ],
+          "blockPos2": [
+            5,
+            5,
+            5
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 30
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "en_us": "Edit this ponder scene!",
+            "zh_cn": "其具体数值可在物品信息中查看"
+          },
+          "point": [
+            2.5,
+            2.0,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 70
+        }
+      ]
+    }
+  ],
+  "pack": "Endfield-Ithink"
+}

@@ -1,0 +1,273 @@
+{
+  "id": "ponderer:belt",
+  "items": [
+    "arknights_endfield:belt"
+  ],
+  "title": {
+    "en_us": "New Scene - belt",
+    "zh_cn": "传送带"
+  },
+  "structures": [
+    "ponderer:basic"
+  ],
+  "tags": [],
+  "scenes": [
+    {
+      "id": "scene_1",
+      "title": {
+        "en_us": "Scene 1",
+        "zh_cn": "简介"
+      },
+      "steps": [
+        {
+          "type": "show_structure",
+          "structure": "ponderer:chuansongdai",
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "en_us": "Edit this ponder scene!",
+            "zh_cn": "这是一条传送带"
+          },
+          "point": [
+            2.5,
+            1.0,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "type": "set_block",
+          "block": "minecraft:chest",
+          "blockPos": [
+            4,
+            1,
+            2
+          ],
+          "blockPos2": [
+            4,
+            1,
+            2
+          ]
+        },
+        {
+          "type": "set_block",
+          "block": "arknights_endfield:output_port",
+          "blockProperties": {
+            "facing": "west"
+          },
+          "blockPos": [
+            3,
+            1,
+            2
+          ],
+          "blockPos2": [
+            3,
+            1,
+            2
+          ]
+        },
+        {
+          "type": "set_block",
+          "block": "minecraft:chest",
+          "blockPos": [
+            1,
+            1,
+            2
+          ],
+          "blockPos2": [
+            1,
+            1,
+            2
+          ]
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "en_us": "Edit this ponder scene!",
+            "zh_cn": "可以用来运输物品"
+          },
+          "point": [
+            2.5,
+            1.0,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "en_us": "Edit this ponder scene!",
+            "zh_cn": "传送带上物品的运输方向由推送端（工业设备）决定，所以在放置时无需考虑放置方向"
+          },
+          "point": [
+            2.5,
+            1.0,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "en_us": "Edit this ponder scene!",
+            "zh_cn": "除了终末地相关的工业设备可以向传送带主动推送物品外，其他的大部分容器并不能向传送带推送物品"
+          },
+          "point": [
+            3.5,
+            1.5,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "en_us": "Edit this ponder scene!",
+            "zh_cn": "所以需要使用输出端口推送物品"
+          },
+          "point": [
+            3.5,
+            1.5,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 70
+        }
+      ]
+    },
+    {
+      "id": "s_53365",
+      "title": {
+        "zh_cn": "放置"
+      },
+      "steps": [
+        {
+          "type": "show_structure",
+          "structure": "ponderer:chuansongdai2"
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "en_us": "Edit this ponder scene!",
+            "zh_cn": "传送带的放置逻辑参考了Minecraft原版的铁轨，并做了一定的拓展"
+          },
+          "point": [
+            2.5,
+            1.0,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "type": "destroy_block",
+          "blockPos": [
+            3,
+            1,
+            2
+          ]
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "en_us": "Edit this ponder scene!",
+            "zh_cn": "例如传送带可以悬空放置"
+          },
+          "point": [
+            2.5,
+            1.0,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "type": "set_block",
+          "block": "arknights_endfield:belt",
+          "blockProperties": {
+            "facing": "west"
+          },
+          "blockPos": [
+            3,
+            1,
+            1
+          ],
+          "blockPos2": [
+            3,
+            1,
+            3
+          ]
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "en_us": "Edit this ponder scene!",
+            "zh_cn": "传送带也可以重叠"
+          },
+          "point": [
+            2.5,
+            1.0,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 70
+        }
+      ]
+    }
+  ],
+  "pack": "Endfield-Ithink"
+}

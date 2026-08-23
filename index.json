@@ -1,5 +1,11 @@
 {
   "items": {
+    "arknights_endfield": {
+      "type": "fragment",
+      "author": "RSPqfgn",
+      "pathway": "arknights_endfield/fragment.json",
+      "hash": "09736090f7c061a0ba04a3d80ca0aabf5825f096"
+    },
     "dndesires": {
       "type": "fragment",
       "author": "LiPolymer",

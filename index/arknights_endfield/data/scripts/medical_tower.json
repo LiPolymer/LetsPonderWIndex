@@ -1,0 +1,131 @@
+{
+  "id": "ponderer:medical_tower",
+  "items": [
+    "arknights_endfield:medical_tower"
+  ],
+  "title": {
+    "en_us": "New Scene - gun_tower",
+    "zh_cn": "医疗塔"
+  },
+  "structures": [
+    "ponderer:basic"
+  ],
+  "tags": [],
+  "scenes": [
+    {
+      "id": "scene_1",
+      "title": {
+        "en_us": "Scene 1",
+        "zh_cn": "简介"
+      },
+      "steps": [
+        {
+          "type": "show_structure",
+          "structure": "ponderer:yiliaota",
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "en_us": "Edit this ponder scene!",
+            "zh_cn": "这是一个医疗塔"
+          },
+          "point": [
+            2.5,
+            2.0,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "type": "create_entity",
+          "entity": "minecraft:armor_stand",
+          "pos": [
+            4.5,
+            1.0,
+            0.5
+          ],
+          "lookAt": [
+            2.0,
+            3.0,
+            2.0
+          ],
+          "nbt": "{ArmorItems:[{id:\"minecraft:diamond_boots\",count:1},{id:\"minecraft:diamond_leggings\",count:1},{id:\"minecraft:diamond_chestplate\",count:1},{id:\"minecraft:player_head\",count:1}]}"
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "en_us": "Edit this ponder scene!",
+            "zh_cn": "可以治疗其“攻击”范围内的玩家"
+          },
+          "point": [
+            2.5,
+            2.0,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "show_controls",
+          "duration": 40,
+          "point": [
+            4.5,
+            3.0,
+            0.5
+          ],
+          "direction": "down",
+          "item": "arknights_endfield:buck_capsule_c"
+        },
+        {
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "type": "clear_entities",
+          "blockPos": [
+            0,
+            0,
+            0
+          ],
+          "blockPos2": [
+            5,
+            5,
+            5
+          ]
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "en_us": "Edit this ponder scene!",
+            "zh_cn": "其具体数值可在物品信息中查看"
+          },
+          "point": [
+            2.5,
+            2.0,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 70
+        }
+      ]
+    }
+  ],
+  "pack": "Endfield-Ithink"
+}

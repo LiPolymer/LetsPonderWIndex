@@ -1,0 +1,268 @@
+{
+  "id": "ponderer:fe_converter_tutorial",
+  "items": [
+    "arknights_endfield:fe_converter_block"
+  ],
+  "title": {
+    "en_us": "FE Converter - Energy Conversion",
+    "zh_cn": "FE转换器"
+  },
+  "structures": [
+    "ponderer:FEzhuanhuanqi"
+  ],
+  "tags": [],
+  "scenes": [
+    {
+      "id": "fe_converter_overview",
+      "title": {
+        "en_us": "Function & Energy Overview",
+        "zh_cn": "简介"
+      },
+      "steps": [
+        {
+          "type": "show_structure",
+          "structure": "ponderer:FEzhuanhuanqi",
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "show_controls",
+          "duration": 50,
+          "point": [
+            2.0,
+            2.0,
+            2.0
+          ],
+          "direction": "down",
+          "item": "arknights_endfield:fe_converter_block"
+        },
+        {
+          "type": "text",
+          "duration": 50,
+          "text": {
+            "en_us": "This is a FE Converter.",
+            "zh_cn": "这是一个FE转换器"
+          },
+          "point": [
+            2.0,
+            1.5,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 60
+        },
+        {
+          "type": "text",
+          "duration": 50,
+          "text": {
+            "en_us": "It consumes EFU energy to work.",
+            "zh_cn": "它消耗EFU能量工作"
+          },
+          "point": [
+            2.0,
+            1.5,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 60
+        },
+        {
+          "type": "text",
+          "duration": 50,
+          "text": {
+            "en_us": "And converts it to FE energy output.",
+            "zh_cn": "并将其转换为FE能量输出"
+          },
+          "point": [
+            2.0,
+            1.5,
+            2.5
+          ],
+          "placeNearTarget": true
+        },
+        {
+          "type": "idle",
+          "duration": 60
+        },
+        {
+          "type": "text",
+          "duration": 50,
+          "text": {
+            "en_us": "Conversion ratio: 1 EFU = 325 FE.",
+            "zh_cn": "转换比例：1 EFU = 325 FE"
+          },
+          "point": [
+            2.0,
+            1.5,
+            2.5
+          ],
+          "color": "output",
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 60
+        }
+      ]
+    },
+    {
+      "id": "performance_and_usage",
+      "title": {
+        "en_us": "Performance & Usage Details",
+        "zh_cn": "性能与使用细节"
+      },
+      "steps": [
+        {
+          "type": "show_structure",
+          "structure": "ponderer:FEzhuanhuanqi",
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "text",
+          "duration": 50,
+          "text": {
+            "en_us": "Consumes 50 EFU per tick while working.",
+            "zh_cn": "工作时持续消耗 50 EFU/tick"
+          },
+          "point": [
+            2.0,
+            1.5,
+            2.5
+          ],
+          "color": "blue",
+          "placeNearTarget": true
+        },
+        {
+          "type": "idle",
+          "duration": 60
+        },
+        {
+          "type": "text",
+          "duration": 50,
+          "text": {
+            "en_us": "Can cache up to 10000 EFU internally.",
+            "zh_cn": "内部可缓存 10000 EFU"
+          },
+          "point": [
+            2.0,
+            1.5,
+            2.5
+          ],
+          "color": "blue",
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 60
+        },
+        {
+          "type": "text",
+          "duration": 50,
+          "text": {
+            "en_us": "Outputs up to 16.25k FE per tick.",
+            "zh_cn": "每 tick 最多输出 16.25k FE"
+          },
+          "point": [
+            2.0,
+            1.5,
+            2.5
+          ],
+          "color": "blue",
+          "placeNearTarget": true
+        },
+        {
+          "type": "idle",
+          "duration": 60
+        },
+        {
+          "type": "text",
+          "duration": 50,
+          "text": {
+            "en_us": "Note: You can only actively extract the stored FE.",
+            "zh_cn": "注意：只能主动抽取其中存储的FE"
+          },
+          "point": [
+            2.0,
+            1.5,
+            2.5
+          ],
+          "color": "red",
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 60
+        },
+        {
+          "type": "set_block",
+          "block": "createaddition:connector",
+          "blockProperties": {
+            "facing": "down"
+          },
+          "blockPos": [
+            2,
+            2,
+            2
+          ],
+          "blockPos2": [
+            2,
+            2,
+            2
+          ],
+          "immediateDisplay": true,
+          "entranceAnimation": "none"
+        },
+        {
+          "type": "text",
+          "duration": 50,
+          "text": {
+            "en_us": "Recommended to use connector from Create: Addition for extraction.",
+            "zh_cn": "建议使用机械动力：创想附加的接线器等原件进行抽取。"
+          },
+          "point": [
+            2.5,
+            2.5,
+            2.5
+          ],
+          "color": "output",
+          "placeNearTarget": true
+        },
+        {
+          "type": "idle",
+          "duration": 60
+        },
+        {
+          "type": "indicate_success",
+          "blockPos": [
+            2,
+            1,
+            2
+          ]
+        },
+        {
+          "type": "idle",
+          "duration": 60
+        }
+      ]
+    }
+  ],
+  "pack": "Endfield-Ithink"
+}

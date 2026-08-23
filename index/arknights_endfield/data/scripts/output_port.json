@@ -1,0 +1,104 @@
+{
+  "id": "ponderer:output_port",
+  "items": [
+    "arknights_endfield:output_port"
+  ],
+  "title": {
+    "en_us": "New Scene - output_port",
+    "zh_cn": "输出端口"
+  },
+  "structures": [
+    "ponderer:basic"
+  ],
+  "tags": [],
+  "scenes": [
+    {
+      "id": "scene_1",
+      "title": {
+        "en_us": "Scene 1",
+        "zh_cn": "简介"
+      },
+      "steps": [
+        {
+          "type": "show_structure",
+          "structure": "ponderer:shuchuduankou",
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "en_us": "Edit this ponder scene!",
+            "zh_cn": "这是一个输出端口"
+          },
+          "point": [
+            2.5,
+            2.0,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "type": "set_block",
+          "block": "minecraft:chest",
+          "blockPos": [
+            3,
+            1,
+            2
+          ],
+          "blockPos2": [
+            3,
+            1,
+            2
+          ]
+        },
+        {
+          "type": "set_block",
+          "block": "arknights_endfield:belt",
+          "blockProperties": {
+            "belt_shape": "east_west"
+          },
+          "blockPos": [
+            1,
+            1,
+            2
+          ],
+          "blockPos2": [
+            1,
+            1,
+            2
+          ]
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "en_us": "Edit this ponder scene!",
+            "zh_cn": "它可以将容器里的物品输出到传送带上"
+          },
+          "point": [
+            2.5,
+            2.0,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 70
+        }
+      ]
+    }
+  ],
+  "pack": "Endfield-Ithink"
+}

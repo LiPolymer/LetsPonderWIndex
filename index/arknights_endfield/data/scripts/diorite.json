@@ -1,0 +1,73 @@
+{
+  "id": "ponderer:diorite",
+  "items": [
+    "minecraft:diorite"
+  ],
+  "title": {
+    "en_us": "What's this?",
+    "zh_cn": "What's this?"
+  },
+  "structures": [
+    "ponderer:basic"
+  ],
+  "tags": [],
+  "scenes": [
+    {
+      "id": "scene_1",
+      "title": {
+        "en_us": "Diorite",
+        "zh_cn": "Diorite"
+      },
+      "steps": [
+        {
+          "type": "show_structure",
+          "structure": "ponderer:Whatisthis",
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 20
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "en_us": "What's this?",
+            "zh_cn": "What's this?"
+          },
+          "point": [
+            2.5,
+            2.0,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 70
+        },
+        {
+          "type": "text",
+          "duration": 60,
+          "text": {
+            "en_us": "Diorite",
+            "zh_cn": "Diorite."
+          },
+          "point": [
+            2.5,
+            2.0,
+            2.5
+          ],
+          "placeNearTarget": true,
+          "attachKeyFrame": true
+        },
+        {
+          "type": "idle",
+          "duration": 70
+        }
+      ]
+    }
+  ],
+  "pack": "Endfield-Ithink"
+}
